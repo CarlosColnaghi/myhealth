@@ -13,3 +13,6 @@ spring:
   jpa:
     hibernate:
       ddl-auto: validate
+mqtt:
+  host: "localhost"
+  port: "1883"

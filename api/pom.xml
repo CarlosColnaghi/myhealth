@@ -81,7 +81,12 @@
 			<artifactId>spring-boot-starter-websocket-test</artifactId>
 			<scope>test</scope>
 		</dependency>
-	</dependencies>
+    <dependency>
+      <groupId>com.hivemq</groupId>
+      <artifactId>hivemq-mqtt-client-shaded</artifactId>
+      <version>1.4.2</version>
+    </dependency>
+  </dependencies>
 
 	<build>
 		<plugins>
